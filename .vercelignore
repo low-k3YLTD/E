@@ -1,0 +1,19 @@
+# Ignore old Vite client directory
+client/index.html
+frontend/
+
+# Ignore development files
+*.log
+.env.local
+.env.development
+
+# Ignore build artifacts
+build/
+dist/
+.next/
+node_modules/
+
+# Ignore test files
+**/*.test.ts
+**/*.test.tsx
+__tests__/
